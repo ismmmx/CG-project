@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1797436986 source:/Users/rayhanahmmed/Documents/village/main.cpp
+	<GLUT/glut.h>
+	<GL/glut.h>
+	<cstdlib>
+	<cstdio>
+	<cmath>
+
